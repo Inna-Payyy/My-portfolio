@@ -1,11 +1,37 @@
-body {
-   
+:root {
+    --bg-colour: #DEDFD7;
+    --main-colour: #252728;
+    --accent-colour: #D9ED9A;
+    --text-light: #686C65;
 }
-header {
+body {
+  background-color: var(--bg-colour);
+  color: var(--main-colour);
+
+}
+.header {
     display: flex;
     justify-content: space-between;
+    padding: 24px 96px;
+    align-items: center;
 }
-ul {
+.menu__list {
     display: flex;
     list-style: none;
+    gap: 28px;
+    margin: 0;
+    padding: 0;
+}
+.anchor-link {
+    color: var(--main-colour);
+    text-decoration: none;
+}
+.header__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.logo {
+    width: 45px;
+    height: 54px;
 }
