@@ -7,6 +7,7 @@
 body {
   background-color: var(--bg-colour);
   color: var(--main-colour);
+  font-family:"Inter", sans-serif;;
 
 }
 .header {
@@ -32,6 +33,6 @@ body {
     gap: 40px;
 }
 .logo {
-    width: 45px;
-    height: 54px;
+    width: 54px;
+    height: 45px;
 }
