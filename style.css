@@ -36,3 +36,66 @@ body {
     width: 54px;
     height: 45px;
 }
+.hero {
+    display: flex;
+}
+.hero__info {
+}
+.context-text {
+    font-size: 12px;
+    color: var(--text-light);
+}
+.context-small-title {
+    font-size: 20px;
+    font-weight: medium;
+}
+.main-title {
+     font-size: 76px;
+    font-weight: medium;
+}
+.hero__description {
+    font-size: 18px;
+    font-weight: regular;
+    color: var(--text-light);
+}
+.hero__wrapper-button {
+     font-size: 14px;
+    font-weight: medium;
+    display: flex;
+}
+.action-link__icon {
+    width: 20px;
+    height: 20px;
+}
+.action-link {
+    border: 1px #dfd7d7 solid;
+    border-radius: 50px;
+    width: 200px;
+    height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-colour);
+    text-decoration: none;
+    font-size: 14px;
+    gap: 20px;
+   
+}
+.action-link--color {
+    background-color: var(--accent-colour);
+}
+.hero__stack {
+     font-size: 11px;
+    font-weight: medium;
+    color: var(--text-light);
+}
+.hero__avatar {
+}
+.hero__picture {
+}
+.hero__star {
+}
+.hero__tag {
+     font-size: 12px;
+    font-weight: medium;
+}
